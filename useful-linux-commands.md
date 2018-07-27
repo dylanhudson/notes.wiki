@@ -17,3 +17,6 @@ tar -xvf file.tar
 
 create bootable drive for rPi
 dd if=rpi-ubuntu.img of=/dev/sdb
+
+copying files
+scp -i keyfile.pem file.txt user@server.com:~/directory_destination
