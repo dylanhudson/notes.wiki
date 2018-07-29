@@ -12,5 +12,6 @@ Setting up GPU drivers-
 excellent article for ubuntu 14.4 p2.16xlarge:
 https://medium.com/@iraklis/running-hashcat-in-amazons-aws-new-16-gpu-p2-16xlarge-instance-9963f607164c
 This same method worked for me on the p2.xlarge fine. 
-
+and this one explains more in depth:
+https://n0ur5blog.wordpress.com/2017/05/11/howto-crack-hashes-faster-in-the-cloud/
  
