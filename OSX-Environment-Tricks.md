@@ -1,0 +1,1 @@
+When upgrading, some times the xcode CLT path is damaged(?) and invalid active developer path errors appear.  use  "xcode-select --reset" to fix. 
