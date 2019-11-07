@@ -1,4 +1,4 @@
-# Used this bash script to filter out regexs and hash names from the hashcat hashid python script. 
+# bash script to filter out regexs and hash names 
 ~~~~
 #!/bin/bash
 ### this script filters text by whether each line contains one of
