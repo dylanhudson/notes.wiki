@@ -1,0 +1,32 @@
+# Used this bash script to filter out regexs and hash names from the hashcat hashid python script. 
+~~~~
+#!/bin/bash
+### this script filters text by whether each line contains one of
+### 2 separate substrings, and allows different treatment of each.  
+input=$1 #use first command line arg as input file
+output=$2 #and the second CLA for output
+echo $input
+echo $output
+keyword1="regex"
+keyword2="HashInfo"
+while read -r line; do
+  #1st case prints a new, full blank line,  then extracted substring from quotes
+  case "$line" in
+    *"$keyword1"*)
+      extract=$(echo "$line" | grep -o "'.*'")
+      ext_out="\n$extract"
+      echo -e $ext_out >> $output
+      ;;
+  esac
+  #2nd case prints each substring on a newline below the previous case 1
+  case "$line" in
+    *"$keyword2"*)
+    extract_name=$(echo "$line" | grep -o "'.*'")
+    ext_out_name="$extract_name"
+    echo $ext_out_name >> $output
+    ;;
+  esac
+
+
+done <"$input"
+~~~~
