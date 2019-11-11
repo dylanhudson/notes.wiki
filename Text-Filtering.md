@@ -30,3 +30,7 @@ while read -r line; do
 
 done <"$input"
 ~~~~
+
+#sed commands
+gsed -e "s/[[:space:]]\+/ /g"  // remove all whitespace and replace with single space (or char of choice)
+
