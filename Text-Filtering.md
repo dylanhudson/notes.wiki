@@ -33,4 +33,8 @@ done <"$input"
 
 ## sed commands
 gsed -e "s/[[:space:]]\+/ /g"  // remove all whitespace and replace with single space (or char of choice)
+use -i for in place
+
+## regex for filter valid emails from email:password formatted lists
+egrep  '^[^\.@].*[^\.]@+[a-zA-Z0-9\-]+\.[a-zA-Z\.]+:.+$' 
 
