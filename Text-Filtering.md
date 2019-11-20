@@ -35,6 +35,12 @@ done <"$input"
 gsed -e "s/[[:space:]]\+/ /g"  // remove all whitespace and replace with single space (or char of choice)
 use -i for in place
 
+to prepend headers to large file: gsed -i '1s;^;email:password\n;' filename.ext
+capture group syntax: gsed -rn 's/^.*(group1)(group2).*$/\1 \2/p'
+r enables extended regex syntax, -n silences output except for the capture groups indicated by /p'
+
 ## regex for filter valid emails from email:password formatted lists
 egrep  '^[^\.@].*[^\.]@+[a-zA-Z0-9\-]+\.[a-zA-Z\.]+:.+$' 
+
+
 
