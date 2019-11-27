@@ -43,4 +43,5 @@ r enables extended regex syntax, -n silences output except for the capture group
 egrep  '^[^\.@].*[^\.]@+[a-zA-Z0-9\-]+\.[a-zA-Z\.]+:.+$' 
 
 
-
+## filter out invalid byte sequences / normalize to unicode
+iconv -f utf-8 -t utf-8 -c filename.txt > newfile.txt
