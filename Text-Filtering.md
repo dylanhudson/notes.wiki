@@ -49,5 +49,5 @@ iconv -f utf-8 -t utf-8 -c filename.txt > newfile.txt
 
 
 
-##Genomics Commands
+## Genomics Commands
 cat RAW_GENE_FILE | sed -n -e 's/^.*\(..........[INDEL PATTERN]...........\).*$/\1/p' | grep --color=always [INDEL PATTERN]
