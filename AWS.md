@@ -23,4 +23,4 @@ Installing mysql- temporary root password is set during install. It can be found
 -- Setting up a GNU parallel pipeline with EC2 nodes --
 1. Configure EC2 instance and ensure security group rules are configured to allow ssh from the correct ip.
 2. Install parallel (in this case, I'm using Ubuntu) "sudo apt-get update && sudo apt-get install parallel"
-3. 
+3. CD to location of key file, and run "seq 10 | parallel --sshlogin 'ssh -i "my_keyfile.pem" user@**.1**.1**.1**' echo"  to test the connection by echoing back the numbers 1-10. 
