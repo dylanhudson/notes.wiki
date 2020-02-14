@@ -17,3 +17,10 @@ https://n0ur5blog.wordpress.com/2017/05/11/howto-crack-hashes-faster-in-the-clou
 
 #WorkSpaces
 Installing mysql- temporary root password is set during install. It can be found in the server logs in /var/log/mysqld.log
+
+
+
+-- Setting up a GNU parallel pipeline with EC2 nodes --
+1. Configure EC2 instance and ensure security group rules are configured to allow ssh from the correct ip.
+2. Install parallel (in this case, I'm using Ubuntu) "sudo apt-get update && sudo apt-get install parallel"
+3. 
