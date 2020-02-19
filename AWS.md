@@ -15,6 +15,21 @@ This same method worked for me on the p2.xlarge fine.
 and this one explains more in depth:
 https://n0ur5blog.wordpress.com/2017/05/11/howto-crack-hashes-faster-in-the-cloud/
 
+
+-- Building FSy instances in amazon linux--
+//install parallel
+$ (wget -O - pi.dk/3 || lynx -source pi.dk/3 || curl pi.dk/3/ || fetch -o - http://pi.dk/3 ) > install.sh
+sh install.sh
+//install FUSE for mounting the s3 bucket
+sudo amazon-linux-extras install epel
+sudo yum install s3fs-fuse
+//install inotify
+sudo yum install inotify-tools
+//mount s3 bucket (make password file first) https://cloud.netapp.com/blog/amazon-s3-as-a-file-system
+s3fs threat-research.enzoicdev.com ~/s3-threat-research -o use_path_request_style
+
+
+
 #WorkSpaces
 Installing mysql- temporary root password is set during install. It can be found in the server logs in /var/log/mysqld.log
 
