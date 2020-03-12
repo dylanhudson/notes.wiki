@@ -41,7 +41,7 @@ capture group syntax: gsed -rn 's/^.*(group1)(group2).*$/\1 \2/p'
 -r enables extended regex syntax, -n silences output except for the capture groups indicated by /p'
 
 ## regex for filter valid emails from email:password formatted lists
-egrep  '^[^\.@].*[^\.]@+[a-zA-Z0-9\-]+\.[a-zA-Z\.]+:.+$' 
+egrep '^[^@].*[^\.]@{1}[a-zA-Z0-9\-]+\.[a-zA-Z\.]+:.+$' 
 
 
 ## filter out invalid byte sequences / normalize to unicode
