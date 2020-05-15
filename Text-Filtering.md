@@ -43,6 +43,9 @@ capture group syntax: gsed -rn 's/^.*(group1)(group2).*$/\1 \2/p'
 ## regex for filter valid emails from email:password formatted lists
 egrep '^[^@].*[^\.]@{1}[a-zA-Z0-9\-]+\.[a-zA-Z\.]+:.+$' 
 
+## for md5s only
+ egrep -v '^.*@.*:[a-z0-9]{31,}$'
+
 
 ## filter out invalid byte sequences / normalize to unicode
 iconv -f utf-8 -t utf-8 -c filename.txt > newfile.txt
