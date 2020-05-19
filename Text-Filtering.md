@@ -50,7 +50,8 @@ egrep '^[^@].*[^\.]@{1}[a-zA-Z0-9\-]+\.[a-zA-Z\.]+:.+$'
 ## filter out invalid byte sequences / normalize to unicode
 iconv -f utf-8 -t utf-8 -c filename.txt > newfile.txt
 
-
+## capture only desired fields from non-normalized columns
+sed 's/^\(.*:\).*;\(.*\)/\1\2/'
 
 ## Genomics Commands
 cat RAW_GENE_FILE | sed -n -e 's/^.*\(..........[INDEL PATTERN]...........\).*$/\1/p' | grep --color=always [INDEL PATTERN]
