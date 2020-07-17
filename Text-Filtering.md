@@ -53,5 +53,8 @@ iconv -f utf-8 -t utf-8 -c filename.txt > newfile.txt
 ## capture only desired fields from non-normalized columns
 sed 's/^\(.*:\).*;\(.*\)/\1\2/'
 
+## reverse or re-organize columns
+awk -F ":" '{ t=$1 ; $1=$2; $2=t; print }' infile > outfile
+
 ## Genomics Commands
 cat RAW_GENE_FILE | sed -n -e 's/^.*\(..........[INDEL PATTERN]...........\).*$/\1/p' | grep --color=always [INDEL PATTERN]
