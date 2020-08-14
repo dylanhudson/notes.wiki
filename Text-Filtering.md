@@ -56,8 +56,5 @@ sed 's/^\(.*:\).*;\(.*\)/\1\2/'
 ## reverse or re-organize columns
 awk -F ":" '{ t=$1 ; $1=$2; $2=t; print }' infile > outfile
 
-## Genomics Commands
-cat RAW_GENE_FILE | sed -n -e 's/^.*\(..........[INDEL PATTERN]...........\).*$/\1/p' | grep --color=always [INDEL PATTERN]
-
 ## Base 64 conversion-
 base 64 to hex (common) : echo 234292h2i34== | base64 --decode | od -t x8 -An | sed 's/\s//g' 
