@@ -58,3 +58,6 @@ awk -F ":" '{ t=$1 ; $1=$2; $2=t; print }' infile > outfile
 
 ## Base 64 conversion-
 base 64 to hex (common) : echo 234292h2i34== | base64 --decode | od -t x8 -An | sed 's/\s//g' 
+
+## \x0A carriage line break issues 
+can use sed to re-read all the lines in to a new file - sed ':a;N;$!ba;s/\n//g' file
